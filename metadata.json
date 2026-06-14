@@ -1,0 +1,6 @@
+{
+  "name": "PISTE - Faso Mêbo",
+  "description": "Plateforme Intégrée de Suivi des Travaux et des Engagements - Initiative Faso Mêbo",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
